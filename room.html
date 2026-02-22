@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>غرفة King Zoom 👑</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>👑 King Video Room</h2>
+
+<div class="videos" id="videoGrid">
+    <video id="localVideo" autoplay muted></video>
+</div>
+
+<div class="chat">
+    <textarea id="chatBox" placeholder="شات..."></textarea>
+    <input type="text" id="messageInput" placeholder="اكتب رسالتك هنا">
+    <button onclick="sendMessage()">إرسال</button>
+</div>
+
+<div class="controls">
+    <button onclick="toggleMute()">كتم/تشغيل الميكروفون</button>
+    <button onclick="toggleCamera()">كتم/تشغيل الكاميرا</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

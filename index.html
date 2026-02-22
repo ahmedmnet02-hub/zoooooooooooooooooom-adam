@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>King Zoom Advanced 👑</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1>👑 King Zoom Advanced</h1>
+
+<label>اكتب اسمك:</label>
+<input type="text" id="username" placeholder="ملك">
+
+<label>رقم الغرفة:</label>
+<input type="text" id="room" placeholder="1234">
+
+<button onclick="joinRoom()">دخول الغرفة</button>
+
+<script>
+function joinRoom() {
+    const username = document.getElementById("username").value || "ملك";
+    const room = document.getElementById("room").value || "1234";
+    window.location.href = `room.html?name=${username}&room=${room}`;
+}
+</script>
+</body>
+</html>
